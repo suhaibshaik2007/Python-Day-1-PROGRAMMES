@@ -1,3 +1,5 @@
+# WRITE A PYTHON PROGRAMME TO FIND DATA TYPES.
+
 a = 20
 b = 85.5
 c = "Python"
